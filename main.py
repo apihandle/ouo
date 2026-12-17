@@ -1,14 +1,6 @@
 #!/data/data/com.termux/files/usr/bin/env python3
 """
-link - Fast, fully background Playwright tool to resolve, bypass, and extract links.
-Features:
-  1. ⚡ Stealth Evasion (Cloudflare Anti-Bot & Fingerprint spoofing)
-  2. 🌐 Universal Multi-Shortener Support (OuO, GPLinks, Droplink, TinyURL, Bitly, etc.)
-  3. 🚀 Multi-Threading (Parallel link processing with -c / --concurrency)
-  4. ⚠️ Expired & Dead Link Auto-Detection
-  5. 📊 End-of-Job Clean Summary Report
-  6. 🛡️ Public Proxy Scraping, Rotation & Auto-Failover
-"""
+
 
 print("DEBUG: Script started")
 import sys
